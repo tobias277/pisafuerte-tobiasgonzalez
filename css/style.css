@@ -14,7 +14,7 @@
     scroll-margin-top: 76px;
 }
 
-body{
+main{
     background-color: var(--bg-principal);
 }
 
@@ -84,5 +84,19 @@ body{
 
     .carousel-caption{
         bottom: 14%;
+    }
+}
+
+.modo-c{
+    i{
+        color: rgb(255, 89, 0);
+    }
+
+    h5{
+        color: #DEE2E6;
+    }
+
+    p{
+        color: #DEE2EEBF;
     }
 }
