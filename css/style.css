@@ -5,156 +5,211 @@
     scroll-behavior: smooth;
 }
 
-:root{
-    --bg-principal: #212529;
-    --bg-navbar: black;
+:root {
+  --bg-principal: #212529;
+  --bg-navbar: #000000;
+  --accent-brand: rgb(255, 89, 0);
+  --accent-brand-hover: rgb(229, 83, 4);
 }
 
-#productos{
-    scroll-margin-top: 76px;
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-principal);
 }
 
-main{
-    background-color: var(--bg-principal);
+body {
+  background-color: var(--bg-principal);
+  color: #f8f9fa;
 }
 
-.navbar{
-    background-color: var(--bg-navbar);
+main {
+  background-color: var(--bg-principal);
+}
 
-    .navbar-brand{
-        i{
-            color: rgb(255, 89, 0);
-        }
+#productos {
+  scroll-margin-top: 76px;
+  padding-bottom: 3rem;
+}
 
-        span{
-            color: #ffff;
-        }
+/* Navbar */
+.navbar {
+  background-color: var(--bg-navbar);
+
+  .navbar-brand {
+    i {
+      color: var(--accent-brand);
     }
 
-    button{
-        color: gray;
-        border: 1px solid rgba(255, 255, 255, 0.18);
-        
-        .navbar-toggler-icon{
-            color: gray;
-        }
+    span {
+      color: #ffffff;
     }
+  }
 
-    .nav-link{
-        color: gray;
+  .navbar-toggler {
+    color: gray;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
 
-        &:hover{
-            color: #ffff;
-            transition: 1s;
-        }
+  .nav-link {
+    color: gray;
+    transition: color 0.25s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: #ffffff;
     }
+  }
 }
 
-.carousel-item{
-    a{
-        background-color: rgb(255, 89, 0);
+.carousel-item {
+  a.btn {
+    --bs-btn-bg: var(--accent-brand);
+    --bs-btn-border-color: var(--accent-brand);
+    --bs-btn-color: #ffffff;
+    --bs-btn-hover-bg: var(--accent-brand-hover);
+    --bs-btn-hover-border-color: var(--accent-brand-hover);
+    --bs-btn-hover-color: #ffffff;
+  }
+}
 
-        &:hover{
-            background-color: rgb(229, 83, 4);
-        }
+.carousel-img {
+  height: 580px;
+  object-fit: cover;
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.25) 60%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+  pointer-events: none;
+}
+
+.carousel-caption {
+  bottom: 22%;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 480px;
+  }
+
+  .carousel-caption {
+    bottom: 14%;
+  }
+}
+
+.modo-c {
+  i {
+    color: var(--accent-brand);
+  }
+
+  h5 {
+    color: #dee2e6;
+  }
+
+  p {
+    color: #dee2e6bf;
+  }
+}
+
+.producto-card {
+  --bs-card-bg: #1b1e23;
+  --bs-card-color: #f1f3f5;
+  --bs-card-border-color: rgba(255, 255, 255, 0.14);
+  background-color: var(--bs-card-bg);
+  color: var(--bs-card-color);
+  border: 1px solid var(--bs-card-border-color);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 89, 0, 0.55);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
+  }
+}
+
+.producto-img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.precio {
+  color: var(--accent-brand);
+  font-size: 1.15rem;
+}
+
+.btn.detalle,
+.card-body a.btn {
+  --bs-btn-bg: var(--accent-brand);
+  --bs-btn-border-color: var(--accent-brand);
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-bg: var(--accent-brand-hover);
+  --bs-btn-hover-border-color: var(--accent-brand-hover);
+  --bs-btn-hover-color: #ffffff;
+}
+
+.mas {
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+}
+
+.formolu {
+  background-color: var(--bg-principal);
+}
+
+.encabe {
+  background-color: #313436;
+  color: #ffffff;
+
+  a {
+    text-decoration: none;
+    color: gray;
+
+    &:hover {
+      color: #dee2e6;
     }
+  }
+
+  p {
+    color: gray;
+  }
 }
 
-.carousel-img{
-    height: 580px;
-    object-fit: cover;
+.formolu .card {
+  .card-header {
+    background-color: #212529;
+  }
 }
 
-.carousel-overlay{
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.25) 60%, rgba(0, 0, 0, 0.1) 100%);
-    pointer-events: none;
-}
-
-.carousel-caption{
-    bottom: 22%;
-    z-index: 2;
-}
-
-@media(max-width: 768px){
-    .carousel-img{
-        height: 480px;
-    }
-
-    .carousel-caption{
-        bottom: 14%;
-    }
-}
-
-.modo-c{
-    i{
-        color: rgb(255, 89, 0);
-    }
-
-    h5{
-        color: #DEE2E6;
-    }
-
-    p{
-        color: #DEE2EEBF;
-    }
-}
-
-#productos{
-    padding-bottom: 3rem;
-}
-
-.producto-card{
-    background-color: var(--bg-principal);
+.pagi {
+  .page-link {
+    background-color: #212529;
     border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: 0.75rem;
+    color: #dee2e6;
 
-    &:hover{
-        transform: translateY(-6px);
-        box-shadow: 0 18px 36px rgba(253, 249, 249, 0.736), 0 0 0 1px rgba(221, 218, 217, 0.779);
-        transition: 1s;
+    &:hover {
+      background-color: #2c3034;
+      color: #ffffff;
     }
+  }
+
+  .page-item.active .page-link {
+    background-color: var(--accent-brand);
+    border-color: var(--accent-brand);
+    color: #ffffff;
+  }
 }
 
-.producto-img{
-    height: 240px;
-    object-fit: cover;
-}
-
-.precio{
-    color: rgb(255, 89, 0);
-}
-
-.card-body{
-
-    a{
-        background-color: rgb(255, 89, 0);
-        border-color: #111111;
-        color: #ffffff;
-
-        &:hover{
-            color: #ffffff;
-            background-color: rgb(229, 83, 4);
-        }
-    }
-}
-
-.mas{
-    border: 1px solid white;
-    border-radius: 5px;
-}
-
-footer{
-
-    p{
-        font-size: 1.1rem;
-    }
-}
-
-.pagi{
-    a{
-        background-color: #212529;
-        border:1px solid #1d2023e6;
-    }
+footer {
+  p {
+    font-size: 1.1rem;
+  }
 }
