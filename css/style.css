@@ -49,3 +49,13 @@ body{
         }
     }
 }
+
+.carousel-item{
+    a{
+        background-color: rgb(255, 89, 0);
+
+        &:hover{
+            background-color: rgb(229, 83, 4);
+        }
+    }
+}
