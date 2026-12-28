@@ -213,3 +213,48 @@ footer {
     font-size: 1.1rem;
   }
 }
+
+.detail-main {
+  height: 460px;
+  object-fit: cover;
+}
+
+.detail-thumb {
+  height: 110px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+
+  &:hover {
+    border-color: var(--accent-brand);
+    opacity: 0.9;
+  }
+}
+
+.btn-check:checked + .btn-outline-light {
+  background-color: var(--accent-brand);
+  border-color: var(--accent-brand);
+  color: #ffffff;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #1b1e23;
+  color: var(--accent-brand);
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: rgba(255, 89, 0, 0.45);
+}
+
+@media (max-width: 768px) {
+  .detail-main {
+    height: 320px;
+  }
+
+  .detail-thumb {
+    height: 85px;
+  }
+}
