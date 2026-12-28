@@ -27,7 +27,9 @@
     <header class="sticky-top">
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a class="navbar-brand fw-bold d-flex aling-items-center gap-2" href="index.html"
+          <a
+            class="navbar-brand fw-bold d-flex aling-items-center gap-2"
+            href="index.html"
             ><i class="bi bi-lightning-charge-fill"></i
             ><span>PisaFuerte</span></a
           >
@@ -43,7 +45,9 @@
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3 aling-items-lg-center">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3 aling-items-lg-center"
+            >
               <li class="nav-item">
                 <a
                   class="nav-link active text-light"
@@ -65,7 +69,55 @@
         </div>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <div id="pisacarousel" class="carousel slide" data-bs-slide="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./assets/pexels-uniqueton-6321864.jpg" class="d-block w-100 carousel-img" alt="estande de la nueva coleccion de zapatillas" />
+            <div class="carousel-overlay"></div>
+              <div class="carousel-caption text-center">
+                <h2 class="display-5 fw-bold">Nueva Colección 2026</h2>
+                <p>Las zapatillas que marcan tendecia</p>
+                <a href="#" class="btn text-light btn-lg fw-semibold px-4">Ver catálogo</a>
+              </div>
+          </div>
+          <div class="carousel-item">
+            <img src="./assets/pexels-craytive-1456706.jpg" class="d-block w-100 carousel-img" alt="zapatillas deportivas" />
+            <div class="carousel-overlay"></div>
+              <div class="carousel-caption text-center">
+                <h2 class="display-5 fw-bold">Running</h2>
+                <p>Comodidad y rendimiento en cada kilómetro.</p>
+              </div>
+          </div>
+          <div class="carousel-item">
+            <img src="./assets/pexels-rizwan-khan-83915407-36463718.jpg" class="d-block w-100 carousel-img" alt="zapatillas clasicas" />
+            <div class="carousel-overlay"></div>
+              <div class="carousel-caption text-center">
+                <h2 class="display-5 fw-bold">Los clásicos</h2>
+                <p>Modelos de siempre que nunca pasan de moda.</p>
+              </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#pisacarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#pisacarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </main>
     <footer></footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
