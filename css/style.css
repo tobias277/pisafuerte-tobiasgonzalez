@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root{
+    --bg-principal: #212529;
+    --bg-navbar: black;
+}
+
+#productos{
+    scroll-margin-top: 76px;
+}
+
+body{
+    background-color: var(--bg-principal);
+}
+
+.navbar{
+    background-color: var(--bg-navbar);
+
+    .navbar-brand{
+        i{
+            color: rgb(255, 89, 0);
+        }
+
+        span{
+            color: #ffff;
+        }
+    }
+
+    button{
+        color: gray;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        
+        .navbar-toggler-icon{
+            color: gray;
+        }
+    }
+
+    .nav-link{
+        color: gray;
+
+        &:hover{
+            color: #ffff;
+            transition: 1s;
+        }
+    }
+}
